@@ -1,4 +1,5 @@
 ## Downloads Checklist
+- [.Net5 runtime](https://dotnet.microsoft.com/download/dotnet/5.0), mandatory.
 - [DAUM](https://github.com/DarthPointer/DAUM/releases), mandatory.
 - [OffSetter](https://github.com/DarthPointer/OffSetter/releases), mandatory.
 - DRG Parser, strongly recommended. It actually is an obsolete verstion of UnrealUAssetConverter plugin with libs but I didn't find any other plug'n'play replacement. Take it from a zipfile in #how-to-make-mods of the DRG Modding [discord](https://discord.gg/p4UGSnU).
