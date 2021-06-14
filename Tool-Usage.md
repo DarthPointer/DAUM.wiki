@@ -11,3 +11,5 @@ Launch the exe with a full DAUM command. The tool will apply it to the specified
 
 ## Script Execution Mode
 Launch the tool with `-s [script file]` params to execute the specified file as a script. Scripts use all the same commands as interactive and single mode. You can also d'n'drop a script into ExecuteScript.bat or use a special extension for them and associate the bat with it.
+
+Launches with this mode start without a specified uasset to work with, thus all scripts must start with `-f [file name]` [(see here)](QoL-Commands).
