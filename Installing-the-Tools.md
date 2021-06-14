@@ -14,4 +14,4 @@
 - Set `enablePatternReadingHeuristica` to ture if you want to get some (lots of) structures parsed in more detail with a slight change of exceptions. DOES NOT affect changing stuff, `-echange` operation NEEDS all relevant patterns to be declared explicitly to work!
 
 ## Other Files
-- Change first "word" in ExecuteScript.bat to absolute path to daum.exe if you will use it for [script execution mode](/Tool-Usage#script-execution-mode).
+- Change first "word" in ExecuteScript.bat to absolute path to daum.exe if you will use it for [script execution mode](Tool-Usage#script-execution-mode).
