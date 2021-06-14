@@ -20,7 +20,7 @@ Supported operations are:
 - [Parsing](DAUM-Operations#parsing).
 
 ## QoL commands
-Is your Config.json corrupt? Tired of opening and using OffSetter directly by hands? See the list of special commands here.
+Is your Config.json corrupt? Tired of opening and using OffSetter directly by hands? See the list of special commands [here](QoL-Commands).
 
 ## You Will Probably have to write your own patterns to change stuff not covered with redistributed set of patterns!
 // New Page is TODO.
