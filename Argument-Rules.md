@@ -7,7 +7,7 @@ There are two ways you can specify which name to use from Name Map. These are vi
 Either string of its ObjectName, or `-i X`. Keep in mind that indices of imports are negative, start with -1 and decrement along the Import Map.
 
 ## Export
-Either string of ObjectName WITH AUG, AUG CAN NOT BE OMITTED, or `-i X`. Export indices start with 1 and increment along the Export Map.
+Either string of ObjectName WITH AUG, AUG CAN NOT BE OMITTED, or `-i X`. Export indices start with 1 and increment along the Export Map. So it is either `string X` or `-i X`.
 
 ## Object(Index), Import/Export
 Works for import by default, start with `-e` to specify export via ObjectName string. `-e` is not needed if specifying via index as indices of exports and imports do not collide.
