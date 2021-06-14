@@ -9,7 +9,7 @@ The tool can work in 3 modes: interactive (via command-line interface), single-c
 ## Common Rules
 Here you can read general constraints for DAUM commands format. If you remember them, you won't find yourself getting exceptions caused by lacking parametenrs.
 
-## What to Do:
+## What to Do
 DAUM will let you perform many (if not all) operations of hex modding uasset and uexp files. Each change has a command, and most of them are designed the way to keep your files being vaild for parsing.
 Supported operations are:
 
@@ -17,3 +17,6 @@ Supported operations are:
 - Import Map replacement and extension.
 - Export Map extension.
 - Exports value replacement and extension.
+
+## QoL commands
+Is your Config.json corrupt? Tired of opening and using OffSetter directly by hands? See the list of special commands here.
