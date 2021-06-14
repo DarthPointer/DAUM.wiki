@@ -67,3 +67,5 @@ When specifying a type in generation params for a new property, use the names th
 `Name`, `ObjectIndex`,
 `SPNTS` - string.
 And a special name `Array` to enter repeated contexts.
+
+You can try opening files in XXXPatterns folders to better understand the composition of some of the property types.
