@@ -14,8 +14,8 @@ DAUM will let you perform many (if not all) operations of hex modding uasset and
 Supported operations are:
 
 - [Name Map](DAUM-Operations#name-map-`-n`) replacement and extension.
-- [Import Map](DAUM-Operations#import-map-`-n`) replacement and extension.
-- [Export Map](DAUM-Operations#export-map-`-n`) extension.
+- [Import Map](DAUM-Operations#import-map-`-i`) replacement and extension.
+- [Export Map](DAUM-Operations#export-map-`-edef`) extension.
 - Exports value replacement and extension.
 
 ## QoL commands
