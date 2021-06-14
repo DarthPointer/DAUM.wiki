@@ -14,3 +14,6 @@ Works for import by default, start with `-e` to specify export via ObjectName st
 
 ## Value Formats
 Most "primitive types" are parsed with C# `type.Parse(string)`, which means they use conventional formats with regional specifics probably taken into account. Like floats using commas as separator in Russia and throw if you use a dot, I HATE THIS THING.
+
+## Quotes and Escape Sequences
+Everything given in commands between `"` quotes is treated as a single argument, with the quotes stripped of. `""` stands for empty string argument. Use esc-char `\` to "cover" quotes if you need them to be a part of an argument `\"`. If you need the backslash `\` to be a part of an argument, double it `\\`. 
