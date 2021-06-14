@@ -1,7 +1,7 @@
 # Welcome to the DAUM wiki!
 
 ## Getting Started
-Apart from installing the DAUM itself, you will also need to download OffSetter and you could also get DRG Parser and "link" it for maximum comfort levels. Proceed to [installation page](/Installing the Tools).
+Apart from installing the DAUM itself, you will also need to download OffSetter and you could also get DRG Parser and "link" it for maximum comfort levels. Proceed to [installation page](/Installing-the-Tools).
 
 ## Common Rules
 Here you can read general constraints for DAUM commands format. If you remember them, you won't find yourself getting exceptions caused by lacking parametenrs.
