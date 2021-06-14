@@ -1,6 +1,6 @@
 # Welcome to the DAUM wiki!
 
-## Getting Started
+## Before Actual Modding
 Apart from installing the DAUM itself, you will also need to download OffSetter and you could also get DRG Parser and "link" it for maximum comfort levels. Proceed to [installation page](Installing-the-Tools).
 
 ## Ways to work
