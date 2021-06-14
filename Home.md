@@ -3,6 +3,9 @@
 ## Getting Started
 Apart from installing the DAUM itself, you will also need to download OffSetter and you could also get DRG Parser and "link" it for maximum comfort levels. Proceed to [installation page](Installing-the-Tools).
 
+## Ways to work
+The tool can work in 3 modes: interactive (via command-line interface), single-command and script execution. Go here for details and tricks.
+
 ## Common Rules
 Here you can read general constraints for DAUM commands format. If you remember them, you won't find yourself getting exceptions caused by lacking parametenrs.
 
