@@ -58,6 +58,9 @@ If you need to change something inside it, use path `.../TextProperty/IndexOfTex
 Example: `.../TextProperty/0/47/SPNTS/0` will rewrite data in the body of the property at offset of 47 as a Size-Prefixed Null-Terminated String.
 If you need to add a text property, provide its body as raw bytes string as an extra [generation param](#generation-params). Format is bytes in hexadecimal, all space-separated. It is the way you get them to clipboard from HxD. `"Text TextProperty \"paste bytes here\""`.
 
+## Parsing
+`-eread [export ([name string] X/-i X)]` - spams everything DAUM could read into stdout. You can make the parser go to files automaticaly using `> filename` stdout redirection in command line.
+
 ## Type Designations
 When specifying a type in generation params for a new property, use the names the UE uses in uassets. Paths use a different "dictionary", these are
 `Bool`,
