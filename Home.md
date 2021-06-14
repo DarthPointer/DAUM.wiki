@@ -16,7 +16,8 @@ Supported operations are:
 - [Name Map](DAUM-Operations#name-map--n) replacement and extension.
 - [Import Map](DAUM-Operations#import-map--i) replacement and extension.
 - [Export Map](DAUM-Operations#export-map--edef) extension.
-- Exports value replacement and extension.
+- [Exports](DAUM-Operations#export-change--echange) value replacement and extension.
+- [Parsing].
 
 ## QoL commands
 Is your Config.json corrupt? Tired of opening and using OffSetter directly by hands? See the list of special commands here.
