@@ -24,6 +24,7 @@ have augmentation after it!
 
 ## Export Change `-echange`
 `-echange -r [export] "[path]" "[new value]" [extra params]`. Rewrites value with the specified new one.
+**-echange -a in only available in pre-release 1.3.5.0 as of now!**
 `-echange -a [export] "[path]" "[generation params]" [extra params]`. Adds a new property or array element with null values.
 
 Quotes show which parameters MUST be printed as a sinlge argument, thus put into quotes in case they contain spaces between elements.
