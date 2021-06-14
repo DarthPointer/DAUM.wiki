@@ -13,9 +13,9 @@ The tool can work in 3 modes: interactive (via command-line interface), single-c
 DAUM will let you perform many (if not all) operations of hex modding uasset and uexp files. Each change has a command, and most of them are designed the way to keep your files being vaild for parsing.
 Supported operations are:
 
-- [Name Map](DAUM-Operations#name-map-`-n`) replacement and extension.
-- [Import Map](DAUM-Operations#import-map-`-i`) replacement and extension.
-- [Export Map](DAUM-Operations#export-map-`-edef`) extension.
+- [Name Map](DAUM-Operations#name-map--n) replacement and extension.
+- [Import Map](DAUM-Operations#import-map--i) replacement and extension.
+- [Export Map](DAUM-Operations#export-map--edef) extension.
 - Exports value replacement and extension.
 
 ## QoL commands
