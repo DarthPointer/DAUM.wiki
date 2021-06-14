@@ -11,6 +11,7 @@
 
 Example:
 `-edef -a StatChangeStatusEffectItem 0 Default__StatChangeStatusEffectItem -e Default__STE_Revolver_Neurotoxin_C 0 StatChangeStatusEffectItem 2 41 0 0 0 0 0 0 0 0 1 0 18 1 1 2 1`
+
 Now with outilned parts:
 -edef -a `StatChangeStatusEffectItem` `0` `Default__StatChangeStatusEffectItem` `-e Default__STE_Revolver_Neurotoxin_C 0`
 `StatChangeStatusEffectItem 2` `41` `0 0 0 0 0 0 0 0 1 0 18 1 1 2 1`
