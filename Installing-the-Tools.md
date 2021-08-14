@@ -12,7 +12,7 @@
 - Open it (associate VS Code with .json if you are going to use it and it didn't happen automaticaly).
 - Set relevant `offsetterPath` and `drgParserPath`, they MUST be absoulte paths! SLAHS SYMBOL MUST BE DOUBLED (`//`).
 - Set `autoParseAfterSuccess` to true if you want to reparse files after each interactive mode step that ended without exceptions.
-- Set `enablePatternReadingHeuristica` to ture if you want to get some (lots of) structures parsed in more detail with a slight change of exceptions. DOES NOT affect changing stuff, `-echange` operation NEEDS all relevant patterns to be declared explicitly to work!
+- Set `enablePatternReadingHeuristica` to ture if you want to get some (lots of) structures parsed in more detail with a slight chance of exceptions. DOES NOT affect changing stuff, `-echange` operation NEEDS all relevant patterns to be declared explicitly to work!
 
 ## Other Files
 - Change first "word" in ExecuteScript.bat to absolute path to daum.exe if you will use it for [script execution mode](Tool-Usage#script-execution-mode).
