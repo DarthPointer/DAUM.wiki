@@ -8,7 +8,7 @@
 
 `-o`: Pass the further command to OffSetter. Useful to avoid switching between windows and reloading DAUM if you need to call the OffSetter in the process of using DAUM.
 
-`StartRec [file name]`: Record all commands and flush them into specified file upon exiting or calling `StopRec`. This will generate a ready-to-use script.
+`StartRec [file name]`: Record all commands and flush them into specified file upon calling `exit` or `StopRec`. This will generate a ready-to-use script.
 
 `StopRec`: Stop recording and flush.
 
