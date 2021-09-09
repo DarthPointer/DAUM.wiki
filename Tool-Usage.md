@@ -1,3 +1,6 @@
+# WARNING
+ALWAYS OPEN THE .UASSET FILE! Whatever your desired changes are, you only do it feeding the tool a .uasset file, it finds relevant .uexp automatically.
+
 ## Backups
 File changing commands generate backup files, they are named `Original Name.Extra Extension`. Extra extensions can be different but mostly are `.daum` and `.offset`. Tweaked files are saved with the names of original ones.
 
