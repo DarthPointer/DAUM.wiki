@@ -4,25 +4,24 @@
 `-n -r [name (string or -i X)] [new string]`. Replaces string in the name definition.
 
 ## Import Map `-i`
-`-i -a [name 1] [name 2] [import (ObjectName string/-i X)] [name 3]`. Adds import def with `Package = name 1`, `Class = name 2`, specified outer object and `Object Name = name 3`.
+`-i -a [name 1] [name 2] [import (ObjectName string/-i X)] [name 3] [name aug (Int32)]`. Adds import def with `Package = name 1`, `Class = name 2`, specified outer object and `Object Name = name 3 : name aug`.
 
-`-i -r [import to adjust] [name 1/-s] [name 2/-s] [import/-s] [name 3/s]`. Rewrites "fields" of specified import, skips fields mared with `-s`.
+`-i -r [import to adjust] [name 1/-s] [name 2/-s] [import/-s] [name 3/-s] [name aug/-s]`. Rewrites "fields" of specified import, skips fields mared with `-s`.
 
 ## Export Map `-edef`
 `-edef -a [Class(import/export)] [SuperIndex(int)] [Template(i/e)] [Outer(i/e)] [Name(string/index)] [NameAugmentation(int)] [Flags(int)] and 15 more Int32's`. Adds an export definition with specified values. The 15 ints at the end are supposed to be based on an export you want to replicate.
 
 Example:
-`-edef -a StatChangeStatusEffectItem 0 Default__StatChangeStatusEffectItem -e Default__STE_Revolver_Neurotoxin_C 0 StatChangeStatusEffectItem 2 41 0 0 0 0 0 0 0 0 1 0 18 1 1 2 1`
+`-edef -a StatChangeStatusEffectItem 0 0 Default__StatChangeStatusEffectItem 0 -e Default__STE_Revolver_Neurotoxin_C 0 StatChangeStatusEffectItem 2 41 0 0 0 0 0 0 0 0 1 0 18 1 1 2 1`
 
 Now with outilned parts:
--edef -a `StatChangeStatusEffectItem` `0` `Default__StatChangeStatusEffectItem` `-e Default__STE_Revolver_Neurotoxin_C 0`
+-edef -a `StatChangeStatusEffectItem 0` `0` `Default__StatChangeStatusEffectItem 0` `-e Default__STE_Revolver_Neurotoxin_C 0`
 `StatChangeStatusEffectItem 2` `41` `0 0 0 0 0 0 0 0 1 0 18 1 1 2 1`
 
-`StatChangeStatusEffectItem` and `Default__StatChangeStatusEffectItem` are on import/export positions. Neither `-e` nor `-i`
-flags, so these are imports' `Object Name` strings.
+`StatChangeStatusEffectItem 0` and `Default__StatChangeStatusEffectItem 0` are on import/export positions. Neither `-e` nor `-i`
+flags, so these are imports' `[Object Name]` strings with name "augmentations".
 
-`-e Default__STE_Revolver_Neurotoxin_C 0` is another import/export, this time it is an export. Remember export names must
-have augmentation after it!
+`-e Default__STE_Revolver_Neurotoxin_C 0` is another import/export, this time it is an export.
 
 ## Export Change `-echange`
 `-echange -r [export] "[path]" "[new value]" [extra params]`. Rewrites value with the specified new one.
@@ -49,7 +48,7 @@ Examples:
 `UpgradeTiers/Array/0/3/UpgradeTier/Array/0/1` - is an upgrade at T4B.
 
 ### New Value
-New value is a string to be parsed to get target value. For numeric types these are conventional formats, Name Map names are `string` or `-i X`, Object Indices are `string` for import searched by name, `-e string` for export by name, `-i X` to determine the index directly, including null reference `-i 0`. QUOTE THE NEW VALUE IF IT CONTAINS SPACES!
+New value is a string to be parsed to get target value. For numeric types these are conventional formats, Name Map names are `string` or `-i X`, Object Indices are `[name string] [name aug]` for import searched by name, `-e [name string] [name aug]` for export by name, `-i X` to determine the index directly, including null reference `-i 0`. QUOTE THE NEW VALUE IF IT CONTAINS SPACES!
 
 ### Generation Params
 These are normally a list of types inside the quotes `"` needed for new property creation.
@@ -64,7 +63,7 @@ Example: `.../TextProperty/0/47/SPNTS/0` will rewrite data in the body of the pr
 If you need to add a text property, provide its body as raw bytes string as an extra [generation param](#generation-params). Format is bytes in hexadecimal, all space-separated. It is the way you get them to clipboard from HxD. `"Text TextProperty \"paste bytes here\""`.
 
 ## Parsing
-`-eread [export ([name string] X/-i X)]` - spams everything DAUM could read into stdout. You can make the parser go to files automaticaly using `> filename` stdout redirection in command line.
+`-eread [export ([name string] [name aug]/-i [export index])]` - spams everything DAUM could read into stdout.
 
 ## Type Designations
 When specifying a type in generation params for a new property, use the names the UE uses in uassets. Paths use a different "dictionary", these are
