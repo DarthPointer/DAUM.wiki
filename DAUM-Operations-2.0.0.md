@@ -65,6 +65,8 @@ If you need to add a text property, provide its body as raw bytes string as an e
 ## Parsing
 `-eread [export ([name string] [name aug]/-i [export index])]` - spams everything DAUM could read into stdout.
 
+`ReadNames`, `ReadImports`, `ReadExports` - get the data from .uasset name, import and export map into stdout.
+
 ## Type Designations
 When specifying a type in generation params for a new property, use the names the UE uses in uassets. Paths use a different "dictionary", these are
 `Bool`,
