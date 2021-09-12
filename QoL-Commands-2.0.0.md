@@ -8,9 +8,11 @@
 
 `PreloadPatterns`: Use in the beginning of scripts to increase performance. Has a disadvantage of blocking changes in patterns taking effect automaticaly, which is relevant for interactive mode.
 
+`DParse`: Read Name, Import and Export Maps and all the Exports.
+
 `parse`: Call DRG Parser to parse current files.
 
-`-o`: Pass the further command to OffSetter. Useful to avoid switching between windows and reloading DAUM if you need to call the OffSetter in the process of using DAUM.
+`-o`: Execute OffSetter Command. In case you are familiar with OffSetter and for some bad reason you need an OffSetter command and not a "DAUM command" to execute.
 
 `StartRec [file name]`: Record all commands and flush them into specified file upon calling `exit` or `StopRec`. This will generate a ready-to-use script.
 
