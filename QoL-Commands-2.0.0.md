@@ -18,8 +18,10 @@
 
 `StopRec`: Stop recording and flush.
 
+`ToFile [file name] [command]`: Executes given command with StdOut being redirected to file specified.
+
 `OutRedir [file name]`: Redirects stdout into the specified file. Creates file if needed. Useful to dump outputs of following commands into a file.
 
-`OutRestore`: Resets stdout to the one used from the app start (console window if started w/o stdout redirection). 
+`OutRestore`: Resets stdout to the one used from the app start (console window if started w/o stdout redirection).
 
 `Exit`: Close the propgram.
