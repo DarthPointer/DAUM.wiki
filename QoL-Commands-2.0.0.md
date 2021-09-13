@@ -1,4 +1,4 @@
-`nullConfig`: Creates a NullConfig.json with all the possible fields mentioned. Fill in and rename to Config.json. Can help if you damaged your config.
+`NullConfig`: Creates a NullConfig.json with all the possible fields mentioned. Fill in and rename to Config.json. Can help if you damaged your config.
 
 `File [file name]` (legacy: `-f [file name]`): Switch to edtiting specified files, use with .uasset file name.
 
