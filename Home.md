@@ -6,6 +6,8 @@ Apart from installing the DAUM itself, you HAVE TO download OffSetter. You can i
 ## Ways to work
 The tool can work in 3 modes: interactive (via command-line interface), single-command and script execution. Go [here](Tool-Usage) for details and tricks.
 
+If you want to have a guided start with tool, follow the [installation instructions](Installing-the-Tools) and then use the DAUM Course doc in the downloadables you got.
+
 ## Common Rules
 [Here](Argument-Rules) you can read general constraints for DAUM commands format. If you remember them, you won't find yourself getting exceptions caused by lacking parametenrs.
 
