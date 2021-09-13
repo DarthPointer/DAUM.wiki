@@ -1,6 +1,6 @@
 `nullConfig`: Creates a NullConfig.json with all the possible fields mentioned. Fill in and rename to Config.json. Can help if you damaged your config.
 
-`-f [file name]`: Switch to edtiting specified files, use with .uasset file name.
+`File [file name]` (legacy: `-f [file name]`): Switch to edtiting specified files, use with .uasset file name.
 
 `ReloadFiles`: Functionally a shortuct for `-f [current file name]` to reload files and read them with changes made with other tools.
 
@@ -10,9 +10,9 @@
 
 `DParse`: Read Name, Import and Export Maps and all the Exports.
 
-`parse`: Call DRG Parser to parse current files.
+`Parse`: Call DRG Parser to parse current files.
 
-`-o`: Execute OffSetter Command. In case you are familiar with OffSetter and for some bad reason you need an OffSetter command and not a "DAUM command" to execute.
+`OffSetter` (legacy: `-o`): Execute OffSetter Command. In case you are familiar with OffSetter and for some bad reason you need an OffSetter command and not a "DAUM command" to execute.
 
 `StartRec [file name]`: Record all commands and flush them into specified file upon calling `exit` or `StopRec`. This will generate a ready-to-use script.
 
@@ -22,4 +22,4 @@
 
 `OutRestore`: Resets stdout to the one used from the app start (console window if started w/o stdout redirection). 
 
-`exit`: Close the propgram.
+`Exit`: Close the propgram.
