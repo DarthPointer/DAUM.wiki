@@ -1,7 +1,7 @@
 ## Name Map `Name`
-`Name -a [string]`. Adds a new name definition for `string` in the name map. Example: `-n -a BoolProperty`.
+`Name -a [string]`. Adds a new name definition for `string` in the name map. Example: `Name -a BoolProperty`.
 
-`Name-r [name (string or -i X)] [new string]`. Replaces string in the name definition.
+`Name -r [name (string or -i X)] [new string]`. Replaces string in the name definition.
 
 ## Import Map `Import`
 `Import -a [name 1] [name 2] [import (ObjectName string/-i X)] [name 3] [name aug (Int32)]`. Adds import def with `Package = name 1`, `Class = name 2`, specified outer object and `Object Name = name 3 : name aug`.
