@@ -1,21 +1,21 @@
-## Name Map `-n`
-`-n -a [string]`. Adds a new name definition for `string` in the name map. Example: `-n -a BoolProperty`.
+## Name Map `Name`
+`Name -a [string]`. Adds a new name definition for `string` in the name map. Example: `-n -a BoolProperty`.
 
-`-n -r [name (string or -i X)] [new string]`. Replaces string in the name definition.
+`Name-r [name (string or -i X)] [new string]`. Replaces string in the name definition.
 
-## Import Map `-i`
-`-i -a [name 1] [name 2] [import (ObjectName string/-i X)] [name 3] [name aug (Int32)]`. Adds import def with `Package = name 1`, `Class = name 2`, specified outer object and `Object Name = name 3 : name aug`.
+## Import Map `Import`
+`Import -a [name 1] [name 2] [import (ObjectName string/-i X)] [name 3] [name aug (Int32)]`. Adds import def with `Package = name 1`, `Class = name 2`, specified outer object and `Object Name = name 3 : name aug`.
 
-`-i -r [import to adjust] [name 1/-s] [name 2/-s] [import/-s] [name 3/-s] [name aug/-s]`. Rewrites "fields" of specified import, skips fields mared with `-s`.
+`Import -r [import to adjust] [name 1/-s] [name 2/-s] [import/-s] [name 3/-s] [name aug/-s]`. Rewrites "fields" of specified import, skips fields mared with `-s`.
 
-## Export Map `-edef`
-`-edef -a [Class(import/export)] [SuperIndex(int)] [Template(i/e)] [Outer(i/e)] [Name(string/index)] [NameAugmentation(int)] [Flags(int)] and 15 more Int32's`. Adds an export definition with specified values. The 15 ints at the end are supposed to be based on an export you want to replicate.
+## Export Map `ExportDef`
+`ExportDef -a [Class(import/export)] [SuperIndex(int)] [Template(i/e)] [Outer(i/e)] [Name(string/index)] [NameAugmentation(int)] [Flags(int)] and 15 more Int32's`. Adds an export definition with specified values. The 15 ints at the end are supposed to be based on an export you want to replicate.
 
 Example:
-`-edef -a StatChangeStatusEffectItem 0 0 Default__StatChangeStatusEffectItem 0 -e Default__STE_Revolver_Neurotoxin_C 0 StatChangeStatusEffectItem 2 41 0 0 0 0 0 0 0 0 1 0 18 1 1 2 1`
+`ExportDef -a StatChangeStatusEffectItem 0 0 Default__StatChangeStatusEffectItem 0 -e Default__STE_Revolver_Neurotoxin_C 0 StatChangeStatusEffectItem 2 41 0 0 0 0 0 0 0 0 1 0 18 1 1 2 1`
 
 Now with outilned parts:
--edef -a `StatChangeStatusEffectItem 0` `0` `Default__StatChangeStatusEffectItem 0` `-e Default__STE_Revolver_Neurotoxin_C 0`
+ExportDef -a `StatChangeStatusEffectItem 0` `0` `Default__StatChangeStatusEffectItem 0` `-e Default__STE_Revolver_Neurotoxin_C 0`
 `StatChangeStatusEffectItem 2` `41` `0 0 0 0 0 0 0 0 1 0 18 1 1 2 1`
 
 `StatChangeStatusEffectItem 0` and `Default__StatChangeStatusEffectItem 0` are on import/export positions. Neither `-e` nor `-i`
@@ -23,12 +23,12 @@ flags, so these are imports' `[Object Name]` strings with name "augmentations".
 
 `-e Default__STE_Revolver_Neurotoxin_C 0` is another import/export, this time it is an export.
 
-## Export Change `-echange`
-`-echange -r [export] "[path]" "[new value]" [extra params]`. Rewrites value with the specified new one.
+## Export Change `ExportChange`
+`ExportChange -r [export] "[path]" "[new value]" [extra params]`. Rewrites value with the specified new one.
 
-`-echange -a [export] "[path]" "[generation params]" [extra params]`. Adds a new property or array element with null values.
+`ExportChange -a [export] "[path]" "[generation params]" [extra params]`. Adds a new property or array element with null values.
 
-`-echange -d [export] "[path]" "" [extra params]`. Deletes property/array element specified in the files. Needs an argument at the end although it disregards its contents so empty argument `""` will do.
+`ExportChange -d [export] "[path]" "" [extra params]`. Deletes property/array element specified in the files. Needs an argument at the end although it disregards its contents so empty argument `""` will do.
 
 Quotes show which parameters MUST be printed as a sinlge argument, thus put into quotes in case they contain spaces between elements.
 
@@ -63,7 +63,7 @@ Example: `.../TextProperty/0/47/SPNTS/0` will rewrite data in the body of the pr
 If you need to add a text property, provide its body as raw bytes string as an extra [generation param](#generation-params). Format is bytes in hexadecimal, all space-separated. It is the way you get them to clipboard from HxD. `"Text TextProperty \"paste bytes here\""`.
 
 ## Parsing
-`-eread [export ([name string] [name aug]/-i [export index])]` - spams everything DAUM could read into stdout.
+`ExportRead [export ([name string] [name aug]/-i [export index])]` - spams everything DAUM could read into stdout.
 
 `ReadNames`, `ReadImports`, `ReadExports` - get the data from .uasset name, import and export map into stdout.
 
