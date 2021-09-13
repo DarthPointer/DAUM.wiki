@@ -8,7 +8,7 @@
 ## DAUM Config
 - Rename ExampleConfig.json of the tool to Config.json.
 - Open it (associate VS Code with .json if you are going to use it and it didn't happen automaticaly).
-- If you use DRG Parser, you can set `drgParserPath`, an ABSOLUTE path! SLASH SYMBOL MUST BE DOUBLED (`//`).
+- If you use DRG Parser, you can set `drgParserPath`, an ABSOLUTE path! SLASH SYMBOL MUST BE DOUBLED (`//`). Legacy feature, but still may be useful for auto-reparse
 - Set `autoParseAfterSuccess` to true if you want to reparse files with DRG Parser after each interactive mode step that ended without exceptions.
 - Set `enablePatternReadingHeuristica` to ture if you want to get some (lots of) structures parsed in more detail with a slight chance of exceptions. DOES NOT affect changing stuff, `-echange` operation NEEDS all relevant patterns to be declared explicitly to work!
 
