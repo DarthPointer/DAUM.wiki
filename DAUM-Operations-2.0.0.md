@@ -28,7 +28,7 @@ flags, so these are imports' `[Object Name]` strings with name "augmentations".
 
 `-echange -a [export] "[path]" "[generation params]" [extra params]`. Adds a new property or array element with null values.
 
-`-echange -a [export] "[path]" "" [extra params]`. Deletes property/array element specified in the files. Needs an argument at the end although it disregards its contents so empty argument `""` will do.
+`-echange -d [export] "[path]" "" [extra params]`. Deletes property/array element specified in the files. Needs an argument at the end although it disregards its contents so empty argument `""` will do.
 
 Quotes show which parameters MUST be printed as a sinlge argument, thus put into quotes in case they contain spaces between elements.
 
