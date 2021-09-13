@@ -6,7 +6,7 @@
 
 `Revert`: Restores files from the latest backup. Backups are files wiht ".daum" postfix, created after each command that changes files contents. Can only undo the latest change (but not bound to app run since it uses backups stored physically with the main files).
 
-`PreloadPatterns`: Use in the beginning of scripts to increase performance. Has a disadvantage of blocking changes in patterns taking effect automaticaly, which is relevant for interactive mode.
+`PreloadPatterns`: Use in the beginning of scripts to increase performance. Has a disadvantage of blocking changes in patterns normally taking effect automaticaly, which is relevant for interactive mode.
 
 `DParse`: Read Name, Import and Export Maps and all the Exports.
 
