@@ -45,7 +45,7 @@ Examples:
 
 `MaxAmmo/Int32/0`
 `VectorForNoReason/Float32/1` - 2nd component of the vector (vector is Float32^3).
-`UpgradeTiers/Array/0/3/UpgradeTier/Array/0/1` - is an upgrade at T4B.
+`UpgradeTiers/Array/0/3/Upgrades/Array/0/1` - is an upgrade at T4B.
 
 ### New Value
 New value is a string to be parsed to get target value. For numeric types these are conventional formats, Name Map names are `string` or `-i X`, Object Indices are `[name string] [name aug]` for import searched by name, `-e [name string] [name aug]` for export by name, `-i X` to determine the index directly, including null reference `-i 0`. QUOTE THE NEW VALUE IF IT CONTAINS SPACES!
@@ -66,6 +66,8 @@ If you need to add a text property, provide its body as raw bytes string as an e
 `ExportRead [export ([name string] [name aug]/-i [export index])]` - spams everything DAUM could read into stdout.
 
 `ReadNames`, `ReadImports`, `ReadExports` - get the data from .uasset name, import and export map into stdout.
+
+`DParse` - read names, imports, export defs and all exports for current file by default. You can specify a different file or folder to parse files, including subfolders.
 
 ## Type Designations
 When specifying a type in generation params for a new property, use the names the UE uses in uassets. Paths use a different "dictionary". Here is the list of available value contexts with input forman specifications.
