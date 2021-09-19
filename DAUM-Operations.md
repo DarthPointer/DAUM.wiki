@@ -69,13 +69,13 @@ If you need to add a text property, provide its body as raw bytes string as an e
 
 ## Type Designations
 When specifying a type in generation params for a new property, use the names the UE uses in uassets. Paths use a different "dictionary". Here is the list of available value contexts with input forman specifications.
-`Bool` - True/False case insensetive;
-`Float32`;
-`[U]IntXX`, `Int32` - in particular for `IntProperty`;
-`GUID` 32 hexadecimal numbers string OR 01234567-0123-0123-0123-0123456789AB;
-`Name` - `(<Name String> | -i <Name Index>) <Augmentation Number (int32)>`;
-`ObjectIndex` - `[-e] (<Object Name String> <Augmentation Number> | -i <Object Index>)` - `-e` stands for "export", use it to search for export by-name, by-index input (with `-i`) disregards `-e` being used or not;
-`SPNTS` - string.
-And a special name `Array` to enter repeated contexts.
+* `Bool` - True/False case insensetive
+* `Float32`
+* `[U]IntXX`, `Int32` - in particular for the case of `IntProperty`
+* `GUID` 32 hexadecimal numbers string OR 01234567-0123-0123-0123-0123456789AB;
+* `Name` - `(<Name String> | -i <Name Index>) <Augmentation Number (int32)>`
+* `ObjectIndex` - `[-e] (<Object Name String> <Augmentation Number> | -i <Object Index>)` - `-e` stands for "export", use it to search for export by-name, by-index input (with `-i`) disregards `-e` being used or not
+* `SPNTS` - string.
+* A special name `Array` to enter repeated contexts.
 
 You can try reading files in XXXPatterns folders to better understand the composition of some of the property types.
